@@ -1,5 +1,5 @@
 # EX No.5.2.DESIGN THE 3D MODEL AS PROVIDED AND CONVERT TO ORTHOGRAPHIC VIEW
-## DATE:
+
 
 ## AIM: 
 To create orthographic view of given 3D model
@@ -29,14 +29,17 @@ Select sketch option and choose create sketch
 Switch to drawing mode from design mode 
           
 ### STEP-6:
-1. Select the base view and position the model to project from base view 
-2. Select the projected view to generate orthographic projections
+1. Select the Base View option and position the 3D model in the required direction.
 
+2. Select the Projected View option and click on the base view to generate the Front View, Top View, and Side View.
+
+3. Place the projected views in the required positions and click OK to complete the orthographic drawing.
 ## INPUT
 ![image](https://user-images.githubusercontent.com/113594316/199412055-fa1f658d-65f4-42c2-9c3c-78c93512e905.png)
 
 ## OUTPUT
 
+<img width="967" height="692" alt="Screenshot 2026-11-29 202155" src="https://github.com/user-attachments/assets/9ce0df8b-1d7a-451d-87a7-860ff4db2397" />
 
 ## RESULT:
 Thus, the given 3D model is converted into orthographic view.
